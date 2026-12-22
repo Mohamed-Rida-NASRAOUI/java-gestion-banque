@@ -34,3 +34,7 @@ src/fr/ece/banque/
 ├── model/    Compte, CompteCourant, CompteEpargne, Operation, OperationType
 └── service/  Banque.java            gestion de l'ensemble des comptes
 ```
+
+## Voir aussi
+
+Mes autres projets sont présentés sur [mon portfolio](https://mohamed-rida-nasraoui.github.io/Portfolio/).
